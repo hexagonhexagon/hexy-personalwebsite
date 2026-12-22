@@ -5,7 +5,7 @@
     <p>Objectively, this game is not the best game in the world. I am pretty sure that large parts of this game were AI generated. The getting to build your own ship part is what intrigued me enough to purchase it, and on release it had a big skill tree where you could unlock new weapons. It is not that deep, and the gameplay gets stale after a couple of hours. The interesting part to me is that no one has analyzed the game super hard since it's so small, and there was a lot you could try to super analyze about the game to try and get the best ship/run. However, the recent 1.2.0 update has upset me and a bunch of other people that were excited about the game, and it interests me enough to want to talk about it for a hot second.</p>
 </section>
 <section>
-    <h3>what the game was like on release</h3>
+    <h3>explaining the game on release</h3>
 </section>
 <section>
     <p>In Graveyard Orbit you are part of a salvaging crew called the Orbitron Corporation, tasked with cleaning up wrecked spaceships that are remnants of a war. Each wrecked spaceship is made up of little hexagon tiles you mine out. There are a few types of hexagon tile.</p>
@@ -30,7 +30,7 @@
     </ul>
     <p>Finally, the ship building. Despite being a ship building game, there are only 8 parts you can put on your ship. You buy ship parts with the money you get from running your ores through the extractor. That being said, each part can be upgraded multiple times. The upgrades cost money, and the higher you want to level a part, the more money you have to pay. Most parts can be upgraded 15 times, bringing it from level 0 to level 15. The energy drive only allows 5 upgrades. Upgrading weapons increases their damage, but doesn't affect the other stats.</p>
     <ul>
-        <li>The energy drive provides thrust, magnet range, and 4 energy to the ship. Every part has an energy cost, and without enough energy you can't put more parts on the ship. Upgrading this gives you 2 more energy for your ship. Putting more energy drives on the ship gives you more thrust and magnet range, up to a cap of 5 energy drives. Note that upgrading the energy drive doesn't affect your thrust and magnet range whatsoever, it's purely calculated on how many drives you have.</li>
+        <li>The energy drive provides thrust, magnet range, 3 ship HP, and 4 energy to the ship. Every part has an energy cost, and without enough energy you can't put more parts on the ship. Upgrading this gives you 2 more energy for your ship. Putting more energy drives on the ship gives you more thrust, magnet range, and ship HP. Thrust and magnet range increases cap at 5 energy drives, while ship HP scales infinitely. Note that upgrading the energy drive doesn't affect your thrust, magnet range, or ship HP whatsoever, it's purely calculated on how many drives you have.</li>
         <li>The cargo is what actually holds all the ore you bring back. It initially costs 1 energy and holds 10 ore, and can be upgraded to hold more ore.</li>
         <li>There is a basic hull part that does absolutely nothing. It comes with the basic starter ship, but it's not really useful for anything.</li>
         <li>The laser is a yellow weapon that costs 1 energy and fires a laser at the closest block it can find, dealing 5 damage.</li>
@@ -42,5 +42,20 @@
     <p>Every part but the energy drive has 3 tiers of upgrades. Upgrading from one tier to the next makes the part take more energy, but upgrades on that part are doubled or tripled in effectiveness to compensate. Tier I starts at level 0, tier II starts at level 6, tier III starts at level 11, and you can't upgrade a part past level 15.</p>
     <p>The last part of the game worth talking about is weapon mods and powerups. Weapon mods are probably the most interesting part of the game. By collecting shards that you find when mining out the wreck, you can unlock weapon mods through the mod skill tree that seriously change how the weapon works. Each mod generally takes 3-5 shards to unlock, and you can only unlock the really powerful mods once you've unlocked the pretty weak mods. You're only allowed one mod per individual weapon, but once you unlock a mod for a weapon you can apply it to as many of that weapon as you have on your ship. Each weapon mod has a tier, dictating the minimum tier the weapon has to be for you to put it on there. Tier I mods can be applied to everything and are generally pretty weak, Tier II mods are pretty strong but require a level 6 weapon, and tier III mods are generally insanely powerful, but require a very expensive level 11 weapon.</p>
     <p>Powerups are a random roll done every 5 minutes that allow you to boost the parts on your ship past what upgrades or mods can give you. You get to pick 1 of 3 percentage based buffs, like +10% cargo or +20% damage. Each part can take up to 5 powerups (energy drives take 1), although it's pretty hard to actually hit that limit.</p>
-    <p>There are more systems in this game that I could talk about like the drone system, map layouts, and story progression, but this is the core of what I really care about.</p>
+    <p>There are more systems in this game that I could talk about like the drone system, map layouts, and story progression, but this is the core of what I'm going to be talking about.</p>
+</section>
+<section>
+    <h3>game balance on release</h3>
+</section>
+<section>
+    <p>I've explained all these systems, so how do they actually come together? I actually found this system rather engaging. These are the kinds of questions that kept me engaged with the game:</p>
+    <ul>
+        <li>Do you need more storage? If you need more storage, should you add more cargo parts or just upgrade your existing cargo parts?</li>
+        <li>Do you need more weapons? Should you upgrade your existing weapons, or swap them out for different weapons? Which weapon mods are the most powerful, and what weapon mods should you be pursuing next?</li>
+        <li>What's the best way to upgrade your extractor to maximize your gains? What are the best buildings, and should you be focusing on your extractor or your ship?</li>
+        <li>What relic is the best to be using right now?</li>
+    </ul>
+    <p>These are interesting questions to think about, and I found it interesting to try and solve them. I spent most of my first campaign playthrough trying out every weapon and experimenting with different extractor layouts, which is a good sign for the game. Unfortunately, there are quite a few pain points with the game that I noticed as I played more and more. I'm going to go through them in no particular order.</p>
+    <p>Let's start with the extractor. The way the extractor buildings work is that they fire at a constant rate: the laser fires 1.5 times/s, and upgrades to 4.5 times/s. The problem is that for some reason, the bigger your ore haul, the faster the belt moves. This means that as you upgrade the storage on your ship, the lasers that could initially handle the ore load just fine start to fall behind, because the game arbitrarily decided that the ore should flow faster now. This means you constantly need to buy more processing buildings and expanding your extractor not because you want to get more efficiency, but rather recover the efficiency you had 2 runs ago. Once your ore haul is big enough, you actually can't shoot the ore with the lasers fast enough to max out their value without a color filter. The maxed out extractor allows 3 parallel lanes to be processed, so you can get two color filters. But if you recall, there are <i>five</i> colors of ore, so you have to pick your two favorite colors you want filtered out, and the rest you have to deal with in bulk.</p>
+    <p>This "not being able to shoot the ore with lasers fast enough" problem causes a bunch of ripple effects</p>
 </section>
