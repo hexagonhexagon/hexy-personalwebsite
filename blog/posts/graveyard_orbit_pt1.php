@@ -84,8 +84,22 @@
     <p>This is the entirety of the extractor. All in all, I think the underlying idea is solid: you mine the ore and now you get to upgrade the ore with all these cool buildings. In practice, it is super underbaked and really needs a balance pass so that half the buildings are worth using. To be clear, it is <i>perfectly</i> fixable, it just needs a keen eye and someone to mess with the numbers and try builds out.</p>
 </section>
 <section>
-    <h3>mods</h3>
+    <h3>ship building</h3>
 </section>
 <section>
-    <p></p>
+    <p>The first problem with ship building is upgrading parts. Upgrades cost too much relative to their benefit, and they are really annoying to keep doing. </p>
+    <p>The first part of this is upgrades costing too much. To get to the heart of this, we are going to investigate something else entirely: how do you fit as much cargo on your ship as possible? There are a few variables here:</p>
+    <ul>
+        <li>Obviously, how many cargo blocks you have on your ship. The more you have, the more storage you get.</li>
+        <li>How much you upgrade each cargo block. Upgrading it gives you more cargo, but each upgrade costs more than the last. Should you upgrade it a lot, or a little?</li>
+        <li>How many energy drives you have. Each cargo takes 1 energy at tier I, 2 energy at tier II, and 3 energy at tier III. To have all these cargo blocks, you need energy drives.</li>
+        <li>How much you upgrade each energy drive. Upgrading them gives you more energy, so a similar question can be asked.</li>
+    </ul>
+    <p>This is a very interesting question, and I actually wrote a program to try and optimize getting the most cargo on the ship for the least cost. Before we go over the results of this program, there's a couple of things we can figure out just by looking at the numbers.</p>
+    <ul>
+        <li>If you compare the energy/total cost of an energy drive, this value is maximized at level 3. This is kinda weird, because energy drives have 5 levels.</li>
+        <li>If you compare the storage/total cost of a cargo, this value actually keeps decreasing the more you upgrade it. This is also kinda weird, because this suggests the best cargo in terms of efficiency is the level 0 cargo.</li>
+    </ul>
+    <p>The naive solution would be to say the best ship would be a collection of level 3 energy drives and level 0 cargos, but this is actually incorrect. The problem is that a level 3 energy drive costs $890 while a level 0 cargo costs $15, so it is actually worth it to upgrade the level 0 cargo a bit. The solution my program approached was having 10 level 3 cargos per 1 level 3 energy drive, and that pattern just repeating the more money you have because part cost doesn't scale with how many you've bought.</p>
+    <p>Let's start with the first part, being tedious to perform. The first way to upgrade a part is to hold left click on it, and it takes about a second to upgrade. The second way to upgrade a part is to find it in the right side panel and click the "upgrade" button, which is instant. While these sound fine in theory, in practice I am upgrading 30+ times over 1 run in the late game, and there is no way to mass-upgrade parts. Thus, it becomes really, really tedious to keep clicking the upgrade button.<</p>
 </section>
